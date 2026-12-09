@@ -46,3 +46,21 @@ Open http://localhost:8080
    (or New -> Blueprint, which uses render.yaml)
 3. Render sets the PORT variable automatically; the app reads it.
 Note: free instances sleep after ~15 min idle, and in-memory data resets on every restart.
+
+
+<img width="1912" height="897" alt="Screenshot 2026-12-06 185701" src="https://github.com/user-attachments/assets/0458fc7c-bb81-4fc0-a4f4-dc6ec4afb6e7" />
+
+
+
+<img width="1883" height="901" alt="Screenshot 2026-12-06 185911" src="https://github.com/user-attachments/assets/e655dac2-5e39-4470-ae88-ae4891930dc4" />
+
+
+
+<img width="1892" height="903" alt="Screenshot 2026-12-06 190003" src="https://github.com/user-attachments/assets/c8660fd8-290a-45ef-b2a9-b5b002aaa15e" />
+
+
+
+<img width="1917" height="897" alt="Screenshot 2026-12-06 190035" src="https://github.com/user-attachments/assets/8fb8a8e4-6706-47ff-b901-361a3994bb61" />
+
+
+
