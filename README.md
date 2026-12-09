@@ -1,8 +1,10 @@
-# Product Management System (Spring Boot, no database)
+#Product Management System
 
-Frontend (HTML + Bootstrap + JS) and backend (Spring Boot REST API) in one project.
-Products are kept in memory: ProductID, ProductName, Category, Price, Quantity.
-ProductID auto-increments from 1. Data resets when the app restarts.
+The Product Management System is a backend-oriented web application developed using Java and Spring Boot to simplify and streamline product management operations. It provides a structured way to manage product-related information, including adding, viewing, updating, and deleting product records.
+
+The application follows RESTful API architecture to enable seamless communication between the client and server. It uses Spring Boot to build a scalable and maintainable backend, making product operations efficient and organized.
+
+This project demonstrates the practical implementation of core backend development concepts, including REST APIs, CRUD operations, layered architecture, and database integration.
 
 ## Requirements
 - Java 17+
